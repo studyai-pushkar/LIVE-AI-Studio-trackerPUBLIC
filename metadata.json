@@ -1,0 +1,6 @@
+{
+  "name": "LedgerView Portfolio Dashboard",
+  "description": "Personal investment portfolio dashboard synced read-only with Google Sheets across multiple Demat accounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
